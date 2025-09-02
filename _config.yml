@@ -1,0 +1,16 @@
+
+# Site settings
+title: Mechanical Engineering
+description: Projects • Notes • Labs • Question Bank
+# Use an official GitHub Pages theme via remote_theme
+remote_theme: pages-themes/cayman@v0.2.0
+
+# Optional: show these pages as navigation links
+# (Cayman theme doesn't use header_pages automatically, so we link manually)
+# header_pages:
+#   - projects.md
+#   - notes.md
+#   - contact.md
+
+# Build settings
+markdown: kramdown
